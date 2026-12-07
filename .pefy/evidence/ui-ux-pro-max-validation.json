@@ -1,6 +1,6 @@
 {
   "status": "validated",
-  "validated_at_utc": "2026-11-30T13:57:18.672754+00:00",
+  "validated_at_utc": "2026-12-07T13:47:42.308439+00:00",
   "canonical_paths": {
     "codex": ".agents/skills/ui-ux-pro-max",
     "copilot_official_prompt": ".github/prompts/ui-ux-pro-max/PROMPT.md",
@@ -243,22 +243,22 @@
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/__pycache__/core.cpython-312.pyc",
       "size": 19571,
-      "sha256": "fe7a758c5ef71eaf7fbf4e5dfe109f298931e007c90def0ef0006aa9175736af"
+      "sha256": "31bbd06d596af376a7b1d54d83d25ec0456f5b03321028c4eb4bd9e7a8fb7d75"
     },
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/__pycache__/design_system.cpython-312.pyc",
       "size": 73122,
-      "sha256": "6015f8af5a4489251007ea08409fd1c1566ab2ad071eff9f6aa16d32bbe61fa2"
+      "sha256": "b280ca8904a5665b64fcf3a150f5e1a7d1c02c92c28476f63d3e4dd316a6e4c0"
     },
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/__pycache__/search.cpython-312.pyc",
       "size": 10554,
-      "sha256": "1264654a02734fe6988e583d99f3191ccbbfb0746dd88b0273b96bf5c9408684"
+      "sha256": "b84aa26b0e22b9a4debedcbad53bb0bf21a384738fd0549cda06a08ac53f2c7d"
     },
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/__pycache__/validate_data.cpython-312.pyc",
       "size": 5359,
-      "sha256": "76c1a62fea063866f82c06933d5850a7428315282b77281217eafdbe39438fc1"
+      "sha256": "0d38867f98cf7f63c1841c51097a9604318adb5e0043c58d9f842c2a60f352d4"
     },
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/core.py",
@@ -278,7 +278,7 @@
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/tests/__pycache__/test_core.cpython-312.pyc",
       "size": 10389,
-      "sha256": "6c35d56e8d7410310b667c43efc0275c04d3e990a483f725f8f0c5db402c822b"
+      "sha256": "8f893d2a3010a98eeda172af931a6d9084b284254eba29c8f25e463cbdcf0530"
     },
     {
       "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_core.py",
@@ -473,22 +473,22 @@
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/__pycache__/core.cpython-312.pyc",
       "size": 19572,
-      "sha256": "d2b9d2630447857aacd073ef25cfe9b3f5d4fdbbbb76a40947700c6a00a82169"
+      "sha256": "958edcda78a49e160014d9e3d919a8abe865952eb3cd0b49348fd9be736e23a2"
     },
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/__pycache__/design_system.cpython-312.pyc",
       "size": 73123,
-      "sha256": "29221363e5b1e31e88ec4d69667dad73a5b7efead40439a54e6c227d1532ec9e"
+      "sha256": "45cc00b2d924ab735b0486458fb35eccfbbbe571798698868a813d092d977622"
     },
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/__pycache__/search.cpython-312.pyc",
       "size": 10555,
-      "sha256": "363f5e0bda8b72e574c7fb6590fd9ad078d5925154f25b0531f1146f85c33745"
+      "sha256": "328a30100a9d04edb50f67a97f5ee9a208357a03d8c612ddc09cf8808946b9d3"
     },
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/__pycache__/validate_data.cpython-312.pyc",
       "size": 5360,
-      "sha256": "fe7e1ce97eb638767660465834ac28e7cccb55dbe1a80e386c82c7f52b3b9140"
+      "sha256": "ecf27ea9ff888ba898ca917879e36ca3d4ff2375ca1f68551c9a2afd0692d259"
     },
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/core.py",
@@ -508,7 +508,7 @@
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/tests/__pycache__/test_core.cpython-312.pyc",
       "size": 10390,
-      "sha256": "e7aea4e0620d35fdec1242da9a42761592e89be01307cfc701e5370195b30383"
+      "sha256": "34c2dba4e5dc9440f2a7c0b115fa7f12693464b0e5b6c46a617717b3a53f6765"
     },
     {
       "path": ".github/prompts/ui-ux-pro-max/scripts/tests/test_core.py",
